@@ -1,0 +1,8 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We proposed output learnability---the minimum student model size needed to learn a teacher's generated text---as an external proxy for language model saturation. Through 20 finetuning experiments across the \pythia model family, we showed that more saturated teachers (higher anisotropy, lower effective rank) produce simpler output distributions that smaller students can learn with lower perplexity. The correlation between teacher anisotropy and average student perplexity is strong and statistically significant ($r = -0.971$, $p = 0.029$), and the minimum student size scales monotonically with teacher size for the first three teacher scales.
+
+Our approach bridges the saturation and knowledge distillation literatures. The capacity gap phenomenon---well-studied in the direction of students being too small---also operates in reverse: students larger than a saturated teacher perform worse than size-matched students. This has practical implications for distillation planning: checking whether a teacher is saturated before selecting a student size could avoid wasted computation.
+
+Future work should expand the teacher range to include more model sizes around the saturation boundary, validate across architectures, and test whether persona-conditioned or style-constrained outputs exhibit the predicted learnability patterns. Multi-seed experiments and formal scaling laws relating effective rank to minimum student size would further strengthen the connection between internal saturation and external learnability.

@@ -1,0 +1,46 @@
+# Ignore all data files - datasets are large and should not be committed
+*.bin
+*.idx
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.arrow
+*.feather
+*.csv
+*.tsv
+*.jsonl
+*.json.gz
+*.txt.gz
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.zst
+*.lz4
+
+# Ignore downloaded dataset directories
+pile/
+wikitext/
+lambada/
+dolly/
+alpaca/
+tinystories/
+c4/
+openwebtext/
+pile-uncopyrighted/
+cache/
+huggingface_cache/
+hf_cache/
+
+# Ignore any raw or processed data subdirs
+raw/
+processed/
+splits/
+
+# But keep README and metadata files
+!README.md
+!*.gitignore
+!*.yaml
+!*.yml

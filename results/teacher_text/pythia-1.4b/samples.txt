@@ -1,0 +1,56 @@
+--- Sample 0 ---
+Ionized gases, such as He, Ne and Ar, are among the most important energy sources worldwide and are also used to make a variety of other chemical products. Such gases may also be used in connection with energy production and/or the production of other energy consuming products, such as water. Water is a key component of industrial processes, e.g., for refining, chemical and thermal processing, as well as other applications such as energy production. The ionizing process used in the production of industrial water produces high pressure and high temperature conditions that generally requires a specialized containment vessel and/or water processing system. The containment vessel and/or water processing system may be used to prevent the escape of high pressure and/or high temperature gases into the atmosphere. The containment vessel and/or water processing system, also referred to as containment vessel or pressure vessel, may be provided with seals to limit the escape of contaminants, such as air, into the pressure vessel and/or any fluids in the pressure vessel. The containment vessel and/or water processing system may also be used to collect and remove residual contaminants from the pressure vessel.
+In order to meet the demand for more efficient production of industrial water, water treatment systems have been built with integrated water treatment, water recovery,
+
+--- Sample 1 ---
+Background {#Sec1}
+==========
+
+The number of persons aged 65 years and over was estimated to increase to 29 million by 2050 (30% of the world's population) \[[@CR1]\]. This increase is expected to be mostly driven by an ageing population in the developed world, as well as in sub-Saharan Africa and emerging nations \[[@CR2]\]. The need for sustainable ageing is therefore vital, and a key factor in its success is health for the whole, rather than solely focusing on the frailest and oldest \[[@CR3]\]. The World Health Organization (WHO) recommends a healthy life expectancy (HLE) of 69 years by the year 2050 \[[@CR4]\]. However, despite the focus on increasing the HLE, the actual longevity is falling. The most recent (2011) report from the WHO showed that life expectancy in high-income countries has risen in most sub-regions \[[@CR5]\], but that it is at a low point in the 'most developed' areas \[[@CR4]\]. A recent global ranking of the top countries, using life expectancy at birth as a criterion, also revealed that despite the success of the 'middle countries', life expectancy at birth in the highest income quintile is still a paltry 48.3 
+
+--- Sample 2 ---
+Taiwan is the world's leading producer of microalgae to meet the growing global demand for biofuels. The country now is the world's largest producer of microalgae and has been exporting to more than 40 countries. Taiwan is also a leading supplier of microalgae and has a production capacity of more than 4 million tonnes of microalgae per year.
+
+Economy of Taiwan as a producer of algal products
+
+Taiwan is not only a leading producer of microalgae but also a very attractive country for exporting them. The country has become the world's leading exporter of microalgae by a long way for three reasons -
+
+Producing microalgae is a cost-efficient and eco-friendly way of producing alternative fuels and chemicals.
+
+Low carbon emissions and carbon sequestration by use of algal products and biofuels.
+
+Low production costs.
+
+The world’s largest producer of microalgae
+
+Taiwan is now the world's leading producer of microalgae. Taiwan is the world’s largest producer of microalgae since its first successful production of algal products in 1983. This year, Taiwan’s production of microalgae reached 9 million
+
+--- Sample 3 ---
+Cigarettes
+
+Cigarettes are one of the most popular and successful ways to quench the thirst of millions of people worldwide. Every cigarette is made of two halves. The top (or "tobacco") half is called the filter, which filters out small airborne and dust particles that can cause diseases such as cancer. The bottom half (or "tobacco oil") contains the tar and nicotine that are what is used to make the nicotine a highly addictive drug that draws people back to smoking. The cigarette is a self-contained device that is lit up by a match. The act of lighting the cigarette makes a spark that is ignited in the burning tobacco. Tobacco smoking is the oldest form of hand-to-mouth smoking and is one of the fastest growing forms of smoking in the world. Over 2 billion cigarettes are smoked worldwide every day, making it the world's number-one source of nicotine intake.
+
+The history of tobacco can be traced back to about 5,000 BC. Smoking began as a method for drying meat. At one point in the 3rd millennium, a few thousand years ago, people were using water, sticks, or even bark to dry meat. It was in ancient China that tobacco was first mentioned. However,
+
+--- Sample 4 ---
+package org.eclipse.cdt.tests.dte;
+
+/*
+ * Test for CDT
+ */
+/*
+ */
+
+import org.eclipse.cdt.core.tests.support.AbstractDTETestCase;
+import org.eclipse.cdt.core.tests.support.DTEFactoryUtil;
+import org.eclipse.cdt.core.tests.support.DTEUnitTests;
+import org.eclipse.cdt.dsf.test.DsfTestConstants;
+import org.eclipse.cdt.dsf.test.AbstractDsfTest;
+import org.eclipse.cdt.dsf.test.dsfbenchmark.DataResult;
+import org.eclipse.cdt.dsf.test.dsfbenchmark.DataResult.Entry;
+import org.eclipse.cdt.dsf.test.testconfiguration.TestDataConfiguration;
+import org.eclipse.cdt.dsf.test.testconfiguration.TestSourceDirectory;
+import org.eclipse.cdt.dsf.test.testconfiguration.TestSuite;
+import org.eclipse.cdt.dsf.test.testconfiguration.TestRunner;
+
+

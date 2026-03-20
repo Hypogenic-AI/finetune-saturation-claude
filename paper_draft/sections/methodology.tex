@@ -1,0 +1,63 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Overview}
+\label{sec:method:overview}
+
+We test whether the complexity of a language model's output distribution---as influenced by saturation---can be measured by the minimum student size needed to learn that distribution. Our experimental pipeline has four stages: (1)~generate text from teacher models of varying sizes, (2)~compute internal saturation metrics for each teacher, (3)~finetune student models of varying sizes on each teacher's text, and (4)~correlate student learnability with teacher saturation.
+
+\subsection{Teacher Models and Text Generation}
+\label{sec:method:teachers}
+
+We use four models from the \pythia family \citep{biderman2023pythia} as teachers: \pythia-70M, 160M, 410M, and 1.4B. These models share the same GPT-NeoX architecture, tokenizer, and training corpus (The Pile), eliminating confounds from tokenization, architecture, or data differences. Prior work has established that models at the smaller end of this range exhibit clear saturation \citep{godey2024saturation}.
+
+For each teacher, we generate 5,000 sequences of 256 tokens using nucleus sampling \citep{holtzman2020curious} with $p = 0.95$ and temperature $\tau = 1.0$, starting from the beginning-of-sequence token. This produces text that reflects the model's learned distribution without conditioning on any prompt, ensuring that the generated corpus captures the full output distribution of each teacher. We split each corpus 90/10 into training (4,500 sequences) and validation (500 sequences) sets using a fixed random seed.
+
+\subsection{Saturation Metrics}
+\label{sec:method:saturation}
+
+We compute three internal saturation metrics for each teacher, following \citet{godey2024saturation}:
+
+\para{Anisotropy.} The average pairwise cosine similarity of the rows of the language model head weight matrix $\mW \in \sR^{V \times d}$, where $V$ is the vocabulary size and $d$ is the hidden dimension:
+\begin{equation}
+    \aniso(\mW) = \frac{2}{V(V-1)} \sum_{i < j} \frac{\vw_i^\top \vw_j}{\|\vw_i\| \|\vw_j\|}
+    \label{eq:anisotropy}
+\end{equation}
+High anisotropy (close to 1) indicates that token representations are concentrated in a narrow cone, a signature of saturation.
+
+\para{Singular value entropy.} The entropy of the normalized singular value distribution of $\mW$:
+\begin{equation}
+    \svent(\mW) = -\sum_{i=1}^{d} \hat{\sigma}_i \log \hat{\sigma}_i, \quad \text{where } \hat{\sigma}_i = \frac{\sigma_i}{\sum_j \sigma_j}
+    \label{eq:sventropy}
+\end{equation}
+Lower entropy indicates that a few singular values dominate, consistent with a low-rank (saturated) representation.
+
+\para{Effective rank.} The number of singular values needed to capture most of the variance in $\mW$. Formally, $\effrank(\mW) = \exp(\svent(\mW))$, but in practice we compute it as the number of singular values exceeding 1\% of the maximum. Higher effective rank indicates a richer, less saturated representation.
+
+\subsection{Student Models and Finetuning}
+\label{sec:method:students}
+
+We finetune five student models---\pythia-14M, 31M, 70M, 160M, and 410M---on each teacher's generated text, yielding 20 teacher--student pairs. All students are initialized from their pretrained \pythia checkpoints (not from random weights), so finetuning adapts an already-capable model to the teacher's specific distribution.
+
+We use the following hyperparameters, held constant across all 20 experiments:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item Learning rate: $5 \times 10^{-5}$ (AdamW optimizer)
+    \item Epochs: 3
+    \item Batch size: 16 (with gradient accumulation of 2, effective batch size 32)
+    \item Weight decay: 0.01
+    \item Warmup ratio: 0.1
+    \item Precision: FP32
+    \item Random seed: 42
+\end{itemize}
+
+\subsection{Evaluation}
+\label{sec:method:eval}
+
+Our primary metric is \textbf{validation perplexity} on the held-out portion of each teacher's generated text:
+\begin{equation}
+    \ppl = \exp\!\left(-\frac{1}{N}\sum_{i=1}^{N} \log p_S(x_i \mid x_{<i})\right)
+    \label{eq:ppl}
+\end{equation}
+where $p_S$ is the finetuned student's distribution and $x_1, \ldots, x_N$ are the tokens in the validation set. Lower perplexity indicates that the student has successfully learned the teacher's output distribution.
+
+We summarize learnability per teacher as the \textbf{average perplexity} across all five student sizes, and identify the \textbf{minimum student size} that achieves perplexity below a threshold. We then compute Pearson correlations between teacher saturation metrics and average student perplexity to test our hypothesis.

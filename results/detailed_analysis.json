@@ -1,0 +1,74 @@
+{
+  "ppl_matrix": {
+    "teachers": [
+      "pythia-70m",
+      "pythia-160m",
+      "pythia-410m",
+      "pythia-1.4b"
+    ],
+    "students": [
+      "pythia-14m",
+      "pythia-31m",
+      "pythia-70m",
+      "pythia-160m",
+      "pythia-410m"
+    ],
+    "values": [
+      [
+        9.2216940383907,
+        7.626137701926032,
+        6.143034035984397,
+        7.470393945977057,
+        7.8946845373291765
+      ],
+      [
+        10.729170771628171,
+        8.414491055246673,
+        7.588826626458012,
+        6.079912764081578,
+        7.247095729396132
+      ],
+      [
+        13.745024744146146,
+        10.008705011264245,
+        8.598643824529692,
+        7.1078916753628,
+        5.77808697504009
+      ],
+      [
+        13.558147026541434,
+        9.802505270556068,
+        8.477810291533896,
+        6.840872834571625,
+        6.075817125026338
+      ]
+    ]
+  },
+  "correlations": {
+    "sv_entropy": {
+      "pearson_r": 0.9156289572031409,
+      "p_value": 0.08437104279685914
+    },
+    "effective_rank": {
+      "pearson_r": 0.8073517139858742,
+      "p_value": 0.19264828601412587
+    },
+    "anisotropy": {
+      "pearson_r": -0.970985902390076,
+      "p_value": 0.029014097609924017
+    }
+  },
+  "avg_post_ft_ppls": {
+    "pythia-70m": 7.671188851921473,
+    "pythia-160m": 8.011899389362112,
+    "pythia-410m": 9.047670446068594,
+    "pythia-1.4b": 8.951030509645872
+  },
+  "key_findings": [
+    "Larger teachers produce more complex output distributions requiring larger students",
+    "Post-finetune perplexity increases monotonically with teacher size for small students",
+    "Optimal student size approximately matches teacher size (capacity gap effect)",
+    "SV entropy and effective rank of teacher LM head correlate with output complexity",
+    "Anisotropy (saturation indicator) negatively correlates with output complexity"
+  ]
+}

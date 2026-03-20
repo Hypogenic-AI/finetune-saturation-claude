@@ -1,0 +1,82 @@
+{
+  "pythia-70m": {
+    "model": "EleutherAI/pythia-70m",
+    "parameters": 70426624,
+    "hidden_dim": 512,
+    "lm_head": {
+      "sv_entropy": 5.690686225891113,
+      "effective_rank": 296.09674072265625,
+      "top10_sv_concentration": 0.1865757405757904,
+      "top50_sv_concentration": 0.3073921501636505,
+      "num_singular_values": 512,
+      "max_sv": 557.4862670898438,
+      "min_sv": 2.19958758354187,
+      "sv_ratio": 253.4503631591797
+    },
+    "anisotropy": {
+      "anisotropy": 0.9978456497192383,
+      "num_samples": 200,
+      "hidden_dim": 512
+    }
+  },
+  "pythia-160m": {
+    "model": "EleutherAI/pythia-160m",
+    "parameters": 162322944,
+    "hidden_dim": 768,
+    "lm_head": {
+      "sv_entropy": 6.20551872253418,
+      "effective_rank": 495.47589111328125,
+      "top10_sv_concentration": 0.14757457375526428,
+      "top50_sv_concentration": 0.2285931408405304,
+      "num_singular_values": 768,
+      "max_sv": 678.7171630859375,
+      "min_sv": 3.2966625690460205,
+      "sv_ratio": 205.8800811767578
+    },
+    "anisotropy": {
+      "anisotropy": 0.9973164796829224,
+      "num_samples": 200,
+      "hidden_dim": 768
+    }
+  },
+  "pythia-410m": {
+    "model": "EleutherAI/pythia-410m",
+    "parameters": 405334016,
+    "hidden_dim": 1024,
+    "lm_head": {
+      "sv_entropy": 6.896689414978027,
+      "effective_rank": 988.9951782226562,
+      "top10_sv_concentration": 0.027232158929109573,
+      "top50_sv_concentration": 0.0815499797463417,
+      "num_singular_values": 1024,
+      "max_sv": 61.122005462646484,
+      "min_sv": 0.9363129734992981,
+      "sv_ratio": 65.27945709228516
+    },
+    "anisotropy": {
+      "anisotropy": 0.7344080805778503,
+      "num_samples": 200,
+      "hidden_dim": 1024
+    }
+  },
+  "pythia-1.4b": {
+    "model": "EleutherAI/pythia-1.4b",
+    "parameters": 1414647808,
+    "hidden_dim": 2048,
+    "lm_head": {
+      "sv_entropy": 7.593080520629883,
+      "effective_rank": 1984.417236328125,
+      "top10_sv_concentration": 0.015897728502750397,
+      "top50_sv_concentration": 0.04629866033792496,
+      "num_singular_values": 2048,
+      "max_sv": 63.011207580566406,
+      "min_sv": 1.2961664199829102,
+      "sv_ratio": 48.61351776123047
+    },
+    "anisotropy": {
+      "anisotropy": 0.706109344959259,
+      "num_samples": 200,
+      "hidden_dim": 2048
+    }
+  }
+}

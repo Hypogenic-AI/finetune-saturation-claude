@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "num_sequences": 5000,
+  "seq_length": 256,
+  "EleutherAI/pythia-70m": {
+    "num_generated": 5000,
+    "device": "cuda:0"
+  },
+  "EleutherAI/pythia-160m": {
+    "num_generated": 5000,
+    "device": "cuda:1"
+  },
+  "EleutherAI/pythia-410m": {
+    "num_generated": 5000,
+    "device": "cuda:2"
+  },
+  "EleutherAI/pythia-1.4b": {
+    "num_generated": 5000,
+    "device": "cuda:3"
+  }
+}

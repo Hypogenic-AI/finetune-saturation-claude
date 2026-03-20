@@ -1,0 +1,270 @@
+{
+  "experiments": {
+    "pythia-70m": {
+      "pythia-14m": {
+        "pre_ppl": 38.77169676102467,
+        "post_ppl": 9.2216940383907,
+        "ppl_ratio": 0.2378460270962613,
+        "ppl_reduction": 29.55000272263397
+      },
+      "pythia-31m": {
+        "pre_ppl": 32.91939458066153,
+        "post_ppl": 7.626137701926032,
+        "ppl_ratio": 0.23166093420217393,
+        "ppl_reduction": 25.293256878735498
+      },
+      "pythia-70m": {
+        "pre_ppl": 1.908988484382906e+31,
+        "post_ppl": 6.143034035984397,
+        "ppl_ratio": 3.217952379618558e-31,
+        "ppl_reduction": 1.908988484382906e+31
+      },
+      "pythia-160m": {
+        "pre_ppl": 1.677828917178959e+30,
+        "post_ppl": 7.470393945977057,
+        "ppl_ratio": 4.452416971414171e-30,
+        "ppl_reduction": 1.677828917178959e+30
+      },
+      "pythia-410m": {
+        "pre_ppl": 32.626318042687195,
+        "post_ppl": 7.8946845373291765,
+        "ppl_ratio": 0.24197289216025028,
+        "ppl_reduction": 24.73163350535802
+      }
+    },
+    "pythia-160m": {
+      "pythia-14m": {
+        "pre_ppl": 43.75175527451701,
+        "post_ppl": 10.729170771628171,
+        "ppl_ratio": 0.24522835036694682,
+        "ppl_reduction": 33.02258450288884
+      },
+      "pythia-31m": {
+        "pre_ppl": 34.908500127544215,
+        "post_ppl": 8.414491055246673,
+        "ppl_ratio": 0.24104418764779012,
+        "ppl_reduction": 26.494009072297544
+      },
+      "pythia-70m": {
+        "pre_ppl": 4.3012425077593566e+30,
+        "post_ppl": 7.588826626458012,
+        "ppl_ratio": 1.7643335879732236e-30,
+        "ppl_reduction": 4.3012425077593566e+30
+      },
+      "pythia-160m": {
+        "pre_ppl": 2.1718437520196638e+29,
+        "post_ppl": 6.079912764081578,
+        "ppl_ratio": 2.7994245711403877e-29,
+        "ppl_reduction": 2.1718437520196638e+29
+      },
+      "pythia-410m": {
+        "pre_ppl": 24.182778579420674,
+        "post_ppl": 7.247095729396132,
+        "ppl_ratio": 0.299680026660102,
+        "ppl_reduction": 16.93568285002454
+      }
+    },
+    "pythia-410m": {
+      "pythia-14m": {
+        "pre_ppl": 49.92100672958774,
+        "post_ppl": 13.745024744146146,
+        "ppl_ratio": 0.275335487895912,
+        "ppl_reduction": 36.175981985441595
+      },
+      "pythia-31m": {
+        "pre_ppl": 36.82434108558604,
+        "post_ppl": 10.008705011264245,
+        "ppl_ratio": 0.271795902281111,
+        "ppl_reduction": 26.815636074321795
+      },
+      "pythia-70m": {
+        "pre_ppl": 5.11665330969003e+28,
+        "post_ppl": 8.598643824529692,
+        "ppl_ratio": 1.6805210953506253e-28,
+        "ppl_reduction": 5.11665330969003e+28
+      },
+      "pythia-160m": {
+        "pre_ppl": 3.388223560677497e+27,
+        "post_ppl": 7.1078916753628,
+        "ppl_ratio": 2.0978225161569716e-27,
+        "ppl_reduction": 3.388223560677497e+27
+      },
+      "pythia-410m": {
+        "pre_ppl": 14.958797883739166,
+        "post_ppl": 5.77808697504009,
+        "ppl_ratio": 0.38626679897327243,
+        "ppl_reduction": 9.180710908699076
+      }
+    },
+    "pythia-1.4b": {
+      "pythia-14m": {
+        "pre_ppl": 68.60134189156743,
+        "post_ppl": 13.558147026541434,
+        "ppl_ratio": 0.19763676121629947,
+        "ppl_reduction": 55.043194865025995
+      },
+      "pythia-31m": {
+        "pre_ppl": 50.99894483929542,
+        "post_ppl": 9.802505270556068,
+        "ppl_ratio": 0.19220996241089086,
+        "ppl_reduction": 41.19643956873935
+      },
+      "pythia-70m": {
+        "pre_ppl": 3.2559084166594064e+36,
+        "post_ppl": 8.477810291533896,
+        "ppl_ratio": 2.603823328738531e-36,
+        "ppl_reduction": 3.2559084166594064e+36
+      },
+      "pythia-160m": {
+        "pre_ppl": 9.91753143243492e+34,
+        "post_ppl": 6.840872834571625,
+        "ppl_ratio": 6.897757653884316e-35,
+        "ppl_reduction": 9.91753143243492e+34
+      },
+      "pythia-410m": {
+        "pre_ppl": 21.627660454576706,
+        "post_ppl": 6.075817125026338,
+        "ppl_ratio": 0.2809280799366634,
+        "ppl_reduction": 15.551843329550367
+      }
+    }
+  },
+  "correlations": {
+    "sv_entropy_vs_ppl_ratio": {
+      "spearman_r": -0.19999999999999998,
+      "p_value": 0.8
+    },
+    "effective_rank_vs_ppl_ratio": {
+      "spearman_r": -0.19999999999999998,
+      "p_value": 0.8
+    },
+    "teacher_params_vs_ppl_ratio": {
+      "spearman_r": -0.19999999999999998,
+      "p_value": 0.8
+    }
+  },
+  "minimum_student_sizes": {
+    "ppl_lt_50": {
+      "pythia-70m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 9.2216940383907
+      },
+      "pythia-160m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 10.729170771628171
+      },
+      "pythia-410m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.745024744146146
+      },
+      "pythia-1.4b": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.558147026541434
+      }
+    },
+    "ppl_lt_100": {
+      "pythia-70m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 9.2216940383907
+      },
+      "pythia-160m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 10.729170771628171
+      },
+      "pythia-410m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.745024744146146
+      },
+      "pythia-1.4b": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.558147026541434
+      }
+    },
+    "ppl_lt_200": {
+      "pythia-70m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 9.2216940383907
+      },
+      "pythia-160m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 10.729170771628171
+      },
+      "pythia-410m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.745024744146146
+      },
+      "pythia-1.4b": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.558147026541434
+      }
+    },
+    "ppl_lt_500": {
+      "pythia-70m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 9.2216940383907
+      },
+      "pythia-160m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 10.729170771628171
+      },
+      "pythia-410m": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.745024744146146
+      },
+      "pythia-1.4b": {
+        "min_student": "pythia-14m",
+        "min_student_params_M": 14,
+        "achieved_ppl": 13.558147026541434
+      }
+    }
+  },
+  "teacher_saturation_data": [
+    {
+      "teacher": "pythia-70m",
+      "params_M": 70,
+      "sv_entropy": 5.690686225891113,
+      "effective_rank": 296.09674072265625,
+      "anisotropy": 0.9978456497192383,
+      "avg_ppl_ratio": 0.1422959706917371
+    },
+    {
+      "teacher": "pythia-160m",
+      "params_M": 160,
+      "sv_entropy": 6.20551872253418,
+      "effective_rank": 495.47589111328125,
+      "anisotropy": 0.9973164796829224,
+      "avg_ppl_ratio": 0.15719051293496777
+    },
+    {
+      "teacher": "pythia-410m",
+      "params_M": 410,
+      "sv_entropy": 6.896689414978027,
+      "effective_rank": 988.9951782226562,
+      "anisotropy": 0.7344080805778503,
+      "avg_ppl_ratio": 0.1866796378300591
+    },
+    {
+      "teacher": "pythia-1.4b",
+      "params_M": 1400,
+      "sv_entropy": 7.593080520629883,
+      "effective_rank": 1984.417236328125,
+      "anisotropy": 0.706109344959259,
+      "avg_ppl_ratio": 0.13415496071277072
+    }
+  ]
+}

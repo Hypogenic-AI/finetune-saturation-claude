@@ -1,0 +1,91 @@
+--- Sample 0 ---
+I'm a man, not a woman. I grew up within the home community. My husband, on the other hand, is my own little child. He takes care of me. He's a good man. He's a good man. So I feel like my son's my son. I'm not saying he wasn't great at sports, just that he was a good guy. He did fine though. I'm not even trying to be an expert on that, but I feel like he was too over-confident in his abilities to have any real insight.
+
+When I was six, I saw your father in college. He was a lot bigger and was athletic in form and athletic in physique. He had three sons. The oldest of them, Sammy, had both sports and, I think, athletic problems.
+
+One day, Sammy was on TV and, at 5 a.m., he got up to look at you and asked, "Where is my father?". You answered, "My father!"
+
+"I'm sorry," Sammy said. "But, but I know your mother was a very talented musician. She played on a television show and was a great singer. Her father was a very great singer,
+
+--- Sample 1 ---
+Pages
+
+Thursday, April 29
+
+Saturday, April 30
+
+This week in Austin he was having a beautiful week, being up and out on a bike, and was just having a wonderful time doing it. He was feeling really hungry and so he started searching for the first thing that came to him. He was just getting into the moment. There were so many things he could learn. What else would he have learned from the first day? His mind and body, how they interacted, and how they had a great interaction with one another, it was amazing. One day I saw a guy who had been on a bike and was driving home from a race he was in, and he thought: "Who are they driving?" I said:
+
+"They are the guys you go to race, and they said, you cannot do that."
+
+He looked at me. "Yeah, it sounds interesting," he said, laughing. "It's interesting that I can imagine."
+
+Then he went into a deep, deep dive. My mom was one of those kids who likes to take things a little bit too far. I looked at the other kids as well. You can imagine he was thinking to himself how cool it would be. I tried
+
+--- Sample 2 ---
+About this product
+
+A very nice product. We do not buy items from out of state to purchase them in person. When ordering items, please select the item that you want and click 'Add to Cart' to add it. You can make the offer or you can have the items shipped in a secure box or by emailing us.
+
+--- Sample 3 ---
+Introduction {#s1}
+============
+
+Misdiagnosis and misdiagnosis were the main causes of significant disease in stroke patients \[[@R01]\]. The prognosis for the stroke patients varies with the type of stroke; most patients with stroke develop a neurological deficit \[[@R02]\], and the overall severity of stroke patients is higher than the patients with no stroke. The stroke patients with a neurological deficit often do not develop a permanent stroke \[[@R03]\]. A risk factor for stroke occurs through the promotion of stress \[[@R04]\] and stress may induce neurovascular injury \[[@R05]\]. It is well established that stroke patients develop severe cognitive impairment or dementia that eventually lead to permanent cognitive impairment \[[@R06]\].
+
+Several factors have been identified to mediate the cognitive impairment \[[@R07]--[@R10]\]. For example, the severity of brain injury in patients who are admitted to a geriatric unit due to stroke is related to the onset of cognitive impairment \[[@R12]\]. In this regard, several studies have evaluated the cognitive impairment before stroke. Therefore, we sought to examine the cognitive function in a stroke patient prior to admission, before the onset of cognitive impairment, and after stroke.
+
+Methods {#s2}
+=======
+
+A total of 20 patients (14 males and 7 females
+
+--- Sample 4 ---
+package com.facebook
+
+import com.facebook.Facebook;
+
+/**
+ * Created by yuhonggu.zha on 7/3/16
+ */
+public class CreateUserListActivity {
+
+    private String username;
+    private String message;
+
+    /**
+     * Creates new view instance with same name and username.
+     *
+     * @param username The user name.
+     */
+    public static Facebook createUser(String username) {
+        return new Facebook();
+    }
+
+    /**
+     * @return The user id from which to save the created user.
+     */
+    public String getUserId() {
+        return username;
+    }
+
+    /**
+     * @param name String specifying the user name.
+     */
+    public void setUserId(String name) {
+        this.username = name;
+    }
+
+    /**
+     * @return String representing the user id.
+     */
+    public String getUserId() {
+        return username;
+    }
+
+    /**
+     * @param message String specifying the message string for this user.
+     */
+    public void setMessage(String message) {
+        
+

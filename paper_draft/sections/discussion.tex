@@ -1,0 +1,32 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Saturation as Output Simplification}
+\label{sec:discussion:mechanism}
+
+Our results support a simple mechanism linking saturation to output learnability. When a model's hidden dimension is too small to represent the full rank of natural language distributions, the softmax bottleneck forces the model to collapse its representations into a lower-dimensional subspace \citep{godey2024saturation}. This representational collapse directly simplifies the model's output distribution: the generated text has fewer distinct modes, reduced lexical diversity, and more predictable token sequences. A smaller student can capture this simplified distribution because it requires fewer parameters to model fewer modes.
+
+The sharp transition in anisotropy between \pythia-160M (0.997) and \pythia-410M (0.734) suggests a critical boundary around hidden dimension $d \approx 768$--$1024$. Below this threshold, the softmax bottleneck binds severely and output distributions become markedly simpler. Above it, models can represent a richer distribution that demands larger students. This boundary aligns with \citet{godey2024saturation}'s estimate that LM head rank below 1,000 significantly degrades performance.
+
+\subsection{The 1.4B Anomaly}
+\label{sec:discussion:coherence}
+
+The \pythia-1.4B teacher's outputs were slightly easier to learn than the 410M teacher's at small student sizes (14M student: 13.56 vs.\ 13.75; 31M student: 9.80 vs.\ 10.01). We hypothesize that this reflects a coherence--complexity tradeoff: the 1.4B model generates more coherent, internally consistent text that is locally more predictable, even though the underlying distribution it draws from is more complex. A small student benefits from this local predictability. This effect diminishes for larger students, where the 1.4B teacher's output remains slightly harder overall (160M student: 6.84 vs.\ 7.11).
+
+\subsection{Bidirectional Capacity Gap}
+\label{sec:discussion:bidirectional}
+
+The standard capacity gap described by \citet{zhang2023curse} concerns students that are too \emph{small} for their teacher. Our experiments reveal the opposite direction: students that are too \emph{large} for a saturated teacher also suffer. A 410M student finetuned on 70M teacher text achieves perplexity 7.89, compared to 6.14 for the size-matched 70M student---a 28.5\% degradation. This bidirectional capacity gap has practical implications: when distilling from a model suspected of being saturated, choosing a larger student does not help and may hurt. The optimal student size approximately matches the teacher's size, not the teacher's nominal capacity.
+
+\subsection{Limitations}
+\label{sec:discussion:limitations}
+
+\para{Small sample size for correlations.} With only four teacher models, even strong correlations should be interpreted cautiously. The anisotropy correlation ($r = -0.971$, $p = 0.029$) is significant at the conventional threshold but rests on four data points. Additional teacher sizes---especially in the 200M--400M range where the saturation transition occurs---would strengthen the evidence.
+
+\para{Single seed.} All experiments used a single random seed (42). Multi-seed runs with confidence intervals would increase robustness, particularly for student models near the perplexity threshold where small variations could change the minimum student size determination.
+
+\para{Architecture-specific.} Our results are specific to the \pythia family. Cross-architecture validation---\eg training students from the GPT-2 family on \pythia teacher text---would test whether the relationship generalizes beyond a shared architecture and tokenizer.
+
+\para{No persona or style saturation.} The original hypothesis extends to persona-conditioned outputs (e.g., text generated with style constraints that simplify the distribution). We tested only size-based saturation and did not explore whether prompting or persona conditioning affects learnability in the predicted direction.
+
+\para{Pretrained student initialization.} All students were initialized from pretrained checkpoints rather than random weights. This means the finetuning results reflect adaptation difficulty rather than pure learning difficulty. Random initialization experiments would provide a complementary perspective.

@@ -1,0 +1,90 @@
+--- Sample 0 ---
+I'm a man, yet am having a moment of panic within, and a very basic feeling of vulnerability that I'm quite certain to get over this. I'm a member of the Human Behavioural Society which provides a range of safeguarding behaviour for a person.
+
+In the same month I was diagnosed with autism and my boyfriend became disabled. There was no warning on the Internet after I was on duty but this caused me to be on duty at home instead of at work.
+
+However, it didn't happen.
+
+At work in a local hospital, I was in pain, so I went on to see what was up, and was able to get started (or at least see myself) in a home. This was part of my anxiety theory as it had taught me a little bit about what was happening in my brain.
+
+We were working on two different situations in our lives:
+
+In a home, we were in an emergency. We had a baby, and two of the children were in the hospital. We had no other way around. We stayed overnight in an emergency but were able to deal with the unexpected situations. There wasn't any other place to come.
+
+We were at work in the first two incidents,
+
+--- Sample 1 ---
+Pages
+
+Thursday, April 22, 2009
+
+Welcome to the Last of Us in Austin!
+
+I have been having a long and difficult time trying to make the best of this journey.
+
+I feel so sorry for the city myself so much, but it took a long time to make the decision when we were getting into the weekend. I finally found the best of that time. What's the best time for getting there?
+
+The sun is falling, the rocks are falling, and the ground is still soft and snowy, so it was only two weeks ago when I finally came to Boston to meet Austin!
+
+I feel so sorry for the city, the places I thought were going to be, the paths are getting even the longest today and maybe even the most beautiful ones. But as far as I'm concerned I've probably been totally blown away!
+
+For the summer it's hard for me to believe this will be one of the best. I feel so sorry for the city and all the people of Austin. I've been having a long and hard time trying to make the best of this journey.
+
+I'm proud of what you did in my work. I was a little surprised how much I enjoyed my time there,
+
+--- Sample 2 ---
+Tai-Tai
+
+Tai-Tai (; born January 19, 1961) is an American basketball coach at Columbus, Ohio University in Indianapolis.
+
+Tai-Tai  (Kansas University)
+
+Tai-Tai (Houston Dynamo) was named first head coach of the 1984-85 college basketball season by coach Bill Nye.
+
+Tai-Tai serves as the team's head coach of the 1988 NCAA college basketball season. He is the player-actor of the 1982 WAC-affiliated college basketball season.
+
+Tai-Tai is a head coaching career coach of the Cleveland Redmen for three years.
+
+References
+
+External links
+
+Tai-Tai at basketballdance.com
+
+Category:1961 births
+Category:American football head coaches
+Category:American male college basketball coaches
+Category:Houston Dynamo players from Indiana
+Category:People from Indianapolis, Indiana
+Category:Players of American football from Indiana
+Category:American men's basketball coaches
+Category:American men's basketball players
+Category:People's Republic of Korea players
+Category:People's Republic of Korea basketball players
+Category:Living people
+Category:Hibernical University alumni
+Category
+
+--- Sample 3 ---
+Cotton-derived microparticles are complex components that can compromise the interaction between the surface of various cells and cells of the body.
+The first generation of microparticles is composed of large (1), very large (1) large number of particles (10-20 nm). It is composed of particles of different sizes and proportions, but with no particle properties. Two types of microparticles are composed of several parts: granules (10-20 nm), granules (20-80 nm), granules of different sizes (8 nm), granules of size at least 100 nm. Granular microparticles are made up of various sizes and phases. Both types of microparticles have a diameter of 0.25 nm (approximately 4-5 nm) and an inner diameter of 0.25 nm (approximately 1.0 micron). Granular microparticles are composed of a medium with a diameter of 10-20 nm. There are three distinct types of microparticles (each containing only one microparticle, but with two microparticles, and without a microparticle). These types of microparticles have a specific shape such that they can expand freely inside the surface of cells, thus being able to occupy the cavities of the particles. When they are pressed in the surface, the maximum amount of polymer is used
+
+--- Sample 4 ---
+package org.refactoring.common;
+
+// *** Abstract namespace `.refactoring.common`.
+// *** Abstract namespace `.refactoring.common`.
+// *** Abstract namespace `.refactoring.common`.
+// *** Abstract namespace `.refactoring.common`.
+public abstract abstract class refactoring : public object
+{
+    public abstract class Refactoring : abstract public object {
+        // # We will create new Refactoring constructor for refactoring
+        private refactoring(refactoring)
+        {
+            this.refactoring = refactoring;
+        }
+    }
+}
+
+

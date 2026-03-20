@@ -1,0 +1,117 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Teacher Saturation Metrics}
+\label{sec:results:saturation}
+
+\Tabref{tab:teachers} reports the internal saturation metrics for each teacher. The two smallest models (\pythia-70M and 160M) show anisotropy near 1.0, indicating severe saturation. A sharp drop occurs between 160M (0.997) and 410M (0.734), suggesting a critical transition around hidden dimension $d \approx 768$--$1024$. This is consistent with \citet{godey2024saturation}'s finding that the softmax bottleneck becomes binding when $d < 1000$.
+
+\begin{table}[t]
+    \centering
+    \caption{Teacher model properties and saturation metrics. Anisotropy near 1.0 indicates saturation. A sharp transition occurs between 160M and 410M parameters.}
+    \begin{tabular}{@{}lcccc@{}}
+        \toprule
+        \textbf{Teacher} & \textbf{Params} & \textbf{Hidden Dim} & \textbf{Anisotropy} & \textbf{Eff.\ Rank} \\
+        \midrule
+        \pythia-70M  & 70.4M  & 512  & 0.998 & 296  \\
+        \pythia-160M & 162.3M & 768  & 0.997 & 495  \\
+        \pythia-410M & 405.3M & 1024 & 0.734 & 989  \\
+        \pythia-1.4B & 1414.6M & 2048 & 0.706 & 1984 \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:teachers}
+\end{table}
+
+\subsection{Perplexity Matrix}
+\label{sec:results:ppl}
+
+\Tabref{tab:ppl_matrix} shows the full 4$\times$5 matrix of post-finetuning validation perplexity. Three patterns emerge.
+
+\para{Larger teachers produce harder-to-learn distributions.} For a fixed student size, perplexity generally increases with teacher size. The 14M student achieves perplexity 9.22 on 70M teacher text but 13.75 on 410M teacher text---a 49\% increase. This confirms that less saturated teachers generate more complex output distributions.
+
+\para{Larger students learn better, up to a point.} For a fixed teacher, perplexity decreases as the student grows, but only until the student approximately matches the teacher's size. Beyond that, performance plateaus or degrades (see \secref{sec:results:gap}).
+
+\para{The diagonal holds the best performance.} The lowest perplexity for each teacher falls near the diagonal: 70M$\to$70M (6.14), 160M$\to$160M (6.08), 410M$\to$410M (5.78). Size-matched students consistently outperform both smaller and larger alternatives.
+
+\begin{table}[t]
+    \centering
+    \caption{Post-finetuning validation perplexity (lower is better). Each cell shows the perplexity of a student (row) finetuned on a teacher's generated text (column). Best result per column in \textbf{bold}. The diagonal (size-matched pairs) consistently yields the lowest perplexity.}
+    \begin{tabular}{@{}lcccc@{}}
+        \toprule
+        & \multicolumn{4}{c}{\textbf{Teacher}} \\
+        \cmidrule(lr){2-5}
+        \textbf{Student} & \textsc{70M} & \textsc{160M} & \textsc{410M} & \textsc{1.4B} \\
+        \midrule
+        \pythia-14M  & 9.22  & 10.73 & 13.75 & 13.56 \\
+        \pythia-31M  & 7.63  & 8.41  & 10.01 & 9.80  \\
+        \pythia-70M  & \textbf{6.14}  & 7.59  & 8.60  & 8.48  \\
+        \pythia-160M & 7.47  & \textbf{6.08}  & 7.11  & 6.84  \\
+        \pythia-410M & 7.89  & 7.25  & \textbf{5.78}  & \textbf{6.08}  \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:ppl_matrix}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\linewidth]{figures/heatmap_detailed.png}
+    \caption{Heatmap of post-finetuning perplexity across all teacher--student pairs. Darker cells indicate lower perplexity (better fit). The diagonal band of dark cells confirms that size-matched students perform best. Perplexity increases moving right (larger teachers) and moving away from the diagonal in either direction.}
+    \label{fig:heatmap}
+\end{figure}
+
+\subsection{Saturation Predicts Output Learnability}
+\label{sec:results:correlation}
+
+\Tabref{tab:correlation} reports Pearson correlations between teacher saturation metrics and average post-finetuning perplexity (averaged across all five student sizes for each teacher). The anisotropy correlation is strong and statistically significant: $r = -0.971$, $p = 0.029$. Higher anisotropy (more saturated) corresponds to lower average perplexity (easier to learn). Singular value entropy shows a strong positive trend ($r = 0.916$, $p = 0.084$) that approaches but does not reach conventional significance. Effective rank shows a weaker positive correlation ($r = 0.807$, $p = 0.193$).
+
+\begin{table}[t]
+    \centering
+    \caption{Pearson correlations between teacher saturation metrics and average student perplexity ($n = 4$ teachers). The anisotropy correlation is statistically significant at $\alpha = 0.05$.}
+    \begin{tabular}{@{}lccl@{}}
+        \toprule
+        \textbf{Metric} & \textbf{Pearson $r$} & \textbf{$p$-value} & \textbf{Interpretation} \\
+        \midrule
+        Anisotropy vs.\ Avg PPL   & $\mathbf{-0.971}$ & $\mathbf{0.029}$ & More saturated $\to$ easier to learn \\
+        SV Entropy vs.\ Avg PPL   & $0.916$  & $0.084$ & Lower entropy $\to$ easier to learn \\
+        Eff.\ Rank vs.\ Avg PPL   & $0.807$  & $0.193$ & Lower rank $\to$ easier to learn \\
+        \bottomrule
+    \end{tabular}
+    \label{tab:correlation}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\linewidth]{figures/saturation_vs_complexity.png}
+    \caption{Teacher anisotropy versus average post-finetuning perplexity across student sizes. Each point is one teacher model. The strong negative correlation ($r = -0.971$, $p = 0.029$) confirms that more saturated models (higher anisotropy) produce output distributions that are easier for students to learn.}
+    \label{fig:saturation_correlation}
+\end{figure}
+
+\subsection{Minimum Student Size Analysis}
+\label{sec:results:minstudent}
+
+At a perplexity threshold of 7.0, the minimum student size that achieves this threshold scales monotonically with teacher size:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \pythia-70M teacher: 70M student (PPL = 6.14)
+    \item \pythia-160M teacher: 160M student (PPL = 6.08)
+    \item \pythia-410M teacher: 410M student (PPL = 5.78)
+    \item \pythia-1.4B teacher: 160M student (PPL = 6.84)
+\end{itemize}
+The first three teachers show a clean monotonic relationship. The 1.4B teacher is an exception: its minimum viable student (160M) is smaller than expected, which we discuss in \secref{sec:discussion:coherence}.
+
+\subsection{Capacity Gap Effect}
+\label{sec:results:gap}
+
+An unexpected but theoretically predicted finding is that students \emph{larger} than their teacher perform worse than size-matched students. For the 70M teacher:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item 70M student: PPL = \textbf{6.14}
+    \item 160M student: PPL = 7.47 ($+$21.7\%)
+    \item 410M student: PPL = 7.89 ($+$28.5\%)
+\end{itemize}
+This pattern is consistent across teachers and mirrors the capacity gap phenomenon described by \citet{zhang2023curse}: over-parameterized students have excess capacity that becomes a liability when modeling a simpler distribution. The student's additional parameters do not help because the teacher's output lacks the complexity to utilize them, leading to overfitting or failure to converge to the simpler distribution.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\linewidth]{figures/capacity_gap_effect.png}
+    \caption{Capacity gap effect for the 70M and 160M teachers. For each teacher, the size-matched student achieves the lowest perplexity. Students larger than the teacher show degraded performance, with the gap widening as the size mismatch increases.}
+    \label{fig:capacity_gap}
+\end{figure}

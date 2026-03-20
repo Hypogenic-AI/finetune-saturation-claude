@@ -1,0 +1,35 @@
+--- Sample 0 ---
+Ionized and neutral phospholipid fatty acids from phospholipase C-stimulated human neutrophils.
+The phospholipase C (PLC) from A-9 rat lymphoblast cells was activated by incubation with a phospholipid:phospholipid complex and the products formed were separated by gel chromatography. At low pH, the alpha-phosphatidyl-glycerol phospholipids produced by phospholipase C-1a were predominantly deacylated by phosphatidylethanolamine deacylase (PLD). In contrast, the phosphatidylinositol-3-phosphate-1-phosphate, phosphatidylinositol-4-phosphate, and phosphatidylcholine-2-phosphate forms were primarily deacylated by PLD. At high pH, phospholipase C-1b produced predominantly the alpha-phosphatidyl-5-choline, alpha-phosphatidylethanolamine, and phosphatidic acid forms. Phospholipase C-1a gave a phospholipid mixture of the alpha-phosphatidylethanolamine and phosphatidylinositol-3-phosphate forms. The major products in the phospholipase C-stimulated platelets were the two phospholipids, phosphatidylinositol-4-phosphate and phosphatidylinositol-3-phosphate. The alpha-phosphatidylinositol-4-
+
+--- Sample 1 ---
+Hip joints, such as those that are commonly used to support a chair, provide support for the chair by means of the base being slidably mounted on a support surface. and/or by means of an arm or other type of support structure.
+With the above described chair, the arm/base is often coupled to a base plate by means of one or more fastening elements that are permanently attached to the base plate or that are detachably connected thereto for the purpose of holding the chair in a fixed position.
+The base plate or arm/base support structure may have features that are adapted to increase the efficiency of holding the chair in a fixed position. For example, the support structure may have one or more fastening elements which can be locked in the desired configuration and can be configured so as to maintain the chair in a fixed position.
+For example, U.S. Pat. No. 5,571,865 discloses an arm/base support device that includes an arm, a base, and an additional fastening structure which prevents the arm from sliding off the base during normal use. U.S. Pat. No. 5,788,738 discloses a chair support device that has a support portion that has one or more side portions and a
+
+--- Sample 2 ---
+Tai-Tung
+
+Tai-Tung may refer to:
+ Tai-Tung, Taiwan (齋藤), the former town (松坪) and county seat (齋藤, Kōshoku, Tai-Tung) in modern Taiwan, but now a city (Taichung, Taichung)
+ Tai-Tung, Shandong, a township of Shandong province in China
+
+--- Sample 3 ---
+Introduction {#s1}
+============
+
+Misg*18* in the human genome (HSA) is a relatively novel gene. It is present at two loci in humans, at the 11q13 locus (COSMIC) ([@R10]) and within a single chromosomal region at 13q14.1 (GRCh37-hg19) ([@R21]; [@R35]; [@R38]). This is unusual, given that the region was predicted to have a highly structured gene organization (for details see [Supplementary Table S1](#SD3){ref-type="supplementary-material"}). Indeed, both of the COSMIC loci are relatively large compared to our HSA, as are the three GRCh37-hg19 loci. However, a closer examination of a large-scale annotation from the Gene Ontology, shows that this region contains the *cis*-acting regulatory elements of two transcription factors (including *cis*-binding sites for the Y chromosome REr1 binding motif and for the *trans*-activation response elements (TATA)-sites), multiple nuclear hormone receptor (NHR)-elements and the transcriptional activator BRI1 (for details see [Supplementary Table S1](#SD3){ref-type="supplementary-material"}). The GRCh
+
+--- Sample 4 ---
+package com.tngtech.php.util;
+
+import com.tngtech.php.base.BaseComponent;
+
+/**
+ * Created by jengzang on 2018/8/14.
+ */
+public interface CompositeComponentManager extends BaseComponent {
+}
+
+

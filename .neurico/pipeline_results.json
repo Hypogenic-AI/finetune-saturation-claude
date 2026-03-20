@@ -1,0 +1,27 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/finetune-saturation-claude/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/finetune-saturation-claude/literature_review.md",
+        "resources_catalog": "/workspaces/finetune-saturation-claude/resources.md",
+        "papers_dir": "/workspaces/finetune-saturation-claude/papers",
+        "datasets_dir": "/workspaces/finetune-saturation-claude/datasets",
+        "code_dir": "/workspaces/finetune-saturation-claude/code"
+      },
+      "log_file": "/workspaces/finetune-saturation-claude/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/finetune-saturation-claude/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 2243.890166282654
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 5811.103239059448,
+      "log_file": "/workspaces/finetune-saturation-claude/logs/execution_claude.log",
+      "transcript_file": "/workspaces/finetune-saturation-claude/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/finetune-saturation-claude"
+}
