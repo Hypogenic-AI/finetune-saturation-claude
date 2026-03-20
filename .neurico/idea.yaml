@@ -1,0 +1,24 @@
+idea:
+  title: Judging Saturation Via Finetuning Size
+  domain: nlp
+  hypothesis: 'The degree to which a large language model (LLM) T is saturated with
+    simplified features or persona attributes can be judged by determining the smallest
+    language model S that, when finetuned on T''s tokens, achieves perplexity or accuracy
+    below or above a specified threshold.
+
+    '
+  background:
+    description: 'Can we judge how ''saturated'' an LLM T is with simplified features/persona
+      attributes/etc. by looking at what the smallest LM S we can finetune on T''s
+      tokens is and get perplexity/accuracy below/above some threshold?
+
+      '
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/2CNdPznyIVHGXTC3YMcL
+    idea_id: judging_saturation_via_finetun_20260320_171953_3f26c53c
+    created_at: '2026-03-20T17:19:53.092349'
+    status: submitted
+    github_repo_name: finetune-saturation-claude
+    github_repo_url: https://github.com/Hypogenic-AI/finetune-saturation-claude
